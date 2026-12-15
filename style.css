@@ -258,3 +258,5 @@ html:not(.js) .skyline .win{opacity:1} html:not(.js) .skyline .neon{stroke-dasho
 .hero .art img{transform:scale(1.04)}
 @media (min-width:601px){.hero .art{width:min(1400px,calc(54vh * 16 / 9));max-width:100%}}
 @media (min-width:961px){.hero .skyline{height:160px;margin-top:-90px}.hero .title{padding-bottom:60px}}
+@media (min-width:961px){.hero .skyline{margin-top:-46px}}
+.hero .credit{bottom:auto;top:10px;text-shadow:0 1px 3px rgba(0,0,0,.8)}
