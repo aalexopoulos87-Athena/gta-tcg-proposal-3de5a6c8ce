@@ -256,3 +256,4 @@ html:not(.js) .skyline .win{opacity:1} html:not(.js) .skyline .neon{stroke-dasho
 .flywheel.in .orbit{animation-play-state:running}
 @keyframes orbit{to{stroke-dashoffset:-691}}
 .hero .art img{transform:scale(1.04)}
+@media (min-width:601px){.hero .art{width:min(1400px,calc(66vh * 16 / 9));max-width:100%}}
